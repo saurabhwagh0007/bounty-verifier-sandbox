@@ -1,4 +1,4 @@
 # bounty-verifier-sandbox
 about
 PR verify
-last
+last log
